@@ -1,0 +1,395 @@
+@import url('https://googleapis.com');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #1a1a1a;
+}
+
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* Шапка */
+header {
+    height: 157px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4em;
+}
+
+
+.header_left {
+    display: flex;
+    align-items: center;
+    gap: 2.5em;
+}
+
+
+.header_right {
+    display: flex;
+    align-items: center;
+    gap: 3em;
+}
+
+
+.outline {
+    border: 1px solid black;
+    border-radius: 6px;
+    padding: 12px 36px;
+    transition: 0.2s;
+}
+
+
+.outline:hover {
+    background-color: black;
+    color: white;
+}
+
+
+.common-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-weight: 500;
+}
+
+
+.common-logo img {
+    display: block;
+    width: 60px;
+    height: auto;
+    margin-bottom: 4px;
+}
+
+
+/* Главный экран */
+.company {
+    width: 85vw;
+    min-height: calc(100vh - 180px);
+    margin: 0 auto 4em auto;
+    padding: 60px;
+    border-radius: 4em;
+    display: flex;
+    align-items: center;
+    background-color: #FAEBD7;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)),
+                      url("https://i.postimg.cc/W1NYNRqp/bcb3f4ce7da11d284955471e68ee9a114bb8c230.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.backurl {
+    max-width: 750px;
+}
+
+
+.basic-text {
+    font-family: 'Playfair Display SC', serif;
+    font-weight: 400;
+    font-size: 120px;
+    line-height: 100%;
+    margin-bottom: 20px;
+}
+
+
+.subtitle {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+
+.main-text {
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 520px;
+    margin-bottom: 32px;
+}
+
+
+.main-b {
+    display: inline-block;
+    border: 1px solid white;
+    border-radius: 6px;
+    padding: 14px 36px;
+    background-color: white;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+
+.main-b:hover {
+    background-color: transparent;
+}
+
+
+/* Секция: Технологии проектов */
+.technology {
+    width: 100%;
+}
+
+
+.line {
+    min-height: 50px;
+    background-color: #FFF2DE;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5em 8em;
+}
+
+
+.tech-block {
+    display: flex;
+    justify-content: space-between;
+    padding: 4em 8em;
+    gap: 3em;
+}
+
+
+.house-outline {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #763A0B;
+    border-radius: 12px;
+    padding: 24px;
+    transition: 0.2s;
+}
+
+
+.house-outline:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(118, 58, 11, 0.1);
+}
+
+
+.wbc-img {
+    border-radius: 0.8em;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+
+.wbc-text {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 34px;
+    margin-bottom: 12px;
+}
+
+
+.wbc-desc {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #4a4a4a;
+    margin-bottom: 24px;
+}
+
+
+.silochka {
+    margin-top: auto;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #763A0B;
+    transition: 0.2s;
+}
+
+
+.silochka:hover {
+    opacity: 0.7;
+}
+
+
+/* Секция: Факты */
+.facts {
+    width: 100%;
+}
+
+
+.facts-block {
+    display: flex;
+    justify-content: space-between;
+    padding: 4em 8em;
+    gap: 3em;
+}
+
+
+.facts-outline {
+    flex: 1;
+    background-color: #FFF2DE;
+    border-radius: 12px;
+    padding: 2.5em;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+.facts-title {
+    font-weight: 500;
+    font-size: 24px;
+}
+
+
+.facts-text {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+
+
+
+
+
+
+
+.section-heading {
+    font-size: 1.5em;
+    font-weight: 500;
+    width: 100vw;
+    padding: 1em 64px;
+    margin-top: 3em;
+    margin-bottom: 2em;
+    background-color: #FFF2DE;
+}
+
+
+.steps {
+    width: calc(100vw - 256px);
+    margin-left: 128px;
+}
+
+
+.steps-grid {
+    width: 100%;
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+    "a b c"
+    "d e e";
+    background: black;
+    gap: 1px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+}
+
+
+#steps-cell-1 { grid-area: a; }
+#steps-cell-2 { grid-area: b; }
+#steps-cell-3 { grid-area: c; }
+#steps-cell-4 { grid-area: d; }
+#steps-cell-5 { grid-area: e; }
+
+
+.steps-cell {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 1.5em;
+    background: white;
+}
+
+
+.steps-cell h2 {
+    font-weight: 600;
+    font-size: 1.6em;
+}
+
+
+.steps-cell .steps-price {
+    font-weight: 400;
+    font-size: 1.8em;
+}
+
+
+.steps-learnmore {
+    position: absolute;
+    bottom: 1.5em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.steps-learnmore img {
+    width: .9em;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Футер */
+.under {
+    min-height: 257px;
+    background-color: #FFF2DE;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em 4em;
+}
+
+
+.under .center {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+.under_right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+
+.alignment {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+}
